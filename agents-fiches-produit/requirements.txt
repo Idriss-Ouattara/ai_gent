@@ -1,0 +1,4 @@
+# Aucune dépendance Python : bibliothèque standard uniquement.
+# Prérequis externe : Ollama (https://ollama.com) avec les modèles
+#   ollama pull llama3.1
+#   ollama pull mistral
